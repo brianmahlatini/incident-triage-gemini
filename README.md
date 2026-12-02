@@ -1,5 +1,7 @@
 # Incident Triage with Gemini
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 [![CI](https://github.com/brianmahlatini/incident-triage-gemini/actions/workflows/ci.yml/badge.svg)](https://github.com/brianmahlatini/incident-triage-gemini/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
